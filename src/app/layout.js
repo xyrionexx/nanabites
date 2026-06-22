@@ -12,8 +12,8 @@ const inter = Inter({
 });
 
 export const metadata = {
-  title: "Premium Cookies | Taste the Elegance",
-  description: "Handcrafted, premium cookies baked with passion and the finest ingredients.",
+  title: "Nana Bites - Menua Bersamamu | Cookies & Brownies Premium",
+  description: "Cita rasa autentik cookies dan brownies premium yang dipanggang segar dengan mentega murni pilihan, siap menemani setiap langkah perjalanan rasa Anda.",
 };
 
 export default function RootLayout({ children }) {
